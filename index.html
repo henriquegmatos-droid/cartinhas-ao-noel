@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17483a">
+  <meta name="description" content="Escreva sua cartinha especial para o Papai Noel.">
+  <title>Cartinha de Natal — Correio do Papai Noel</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700;800;900&family=Pacifico&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html" aria-label="Página inicial">
+      <span class="brand-mark">✦</span>
+      <span>Correio de Natal</span>
+    </a>
+    <nav>
+      <a class="nav-link" href="cartas.html">Ler cartinhas <span>→</span></a>
+    </nav>
+  </header>
+
+  <main class="hero">
+    <section class="intro">
+      <p class="eyebrow">Querido Papai Noel</p>
+      <h1>Sua carta<br><span>chega ao Polo Norte</span></h1>
+      <p class="subtitle">Escreva seus desejos, sonhos e novidades deste ano. O trenó pode estar perto, mas sua cartinha começa a viagem agora.</p>
+    </section>
+
+    <section class="card">
+      <form id="letterForm" novalidate>
+        <div class="field-group">
+          <h2>Quem está escrevendo?</h2>
+          <div class="form-grid">
+            <label>
+              <span>Nome da criança</span>
+              <input type="text" name="nome" maxlength="100" placeholder="Seu nome" autocomplete="name" required>
+            </label>
+            <label>
+              <span>Idade</span>
+              <input type="number" name="idade" min="1" max="18" placeholder="Sua idade" required>
+            </label>
+          </div>
+        </div>
+
+        <div class="field-group">
+          <h2>Para onde a carta deve chegar?</h2>
+          <label>
+            <span>Endereço completo</span>
+            <input type="text" name="endereco" maxlength="255" placeholder="Rua, número, bairro" autocomplete="street-address" required>
+          </label>
+          <div class="form-grid three-columns">
+            <label>
+              <span>Cidade</span>
+              <input type="text" name="cidade" maxlength="100" placeholder="Cidade" autocomplete="address-level2" required>
+            </label>
+            <label>
+              <span>Estado</span>
+              <input type="text" name="estado" maxlength="100" placeholder="Estado" autocomplete="address-level1" required>
+            </label>
+            <label>
+              <span>CEP</span>
+              <input type="text" name="cep" maxlength="20" inputmode="numeric" placeholder="00000-000" autocomplete="postal-code" required>
+            </label>
+          </div>
+        </div>
+
+        <div class="field-group letter-field">
+          <h2>Sua cartinha</h2>
+          <label class="sr-only" for="mensagem">Escreva sua cartinha para o Papai Noel</label>
+          <textarea id="mensagem" name="mensagem" maxlength="3000" placeholder="Querido Papai Noel, este ano eu..." required></textarea>
+          <div class="counter"><span id="charCount">0</span> / 3000</div>
+        </div>
+
+        <p id="formMessage" class="form-message" role="alert"></p>
+        <button class="submit-button" type="submit">
+          <span>Enviar ao Papai Noel</span>
+          <span class="button-icon" aria-hidden="true">→</span>
+        </button>
+      </form>
+    </section>
+  </main>
+
+  <script src="storage.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,5 @@
+# Configuração local
+.env
+
+# Arquivos temporários
+*.log

@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17483a">
+  <meta name="description" content="Leia as cartinhas enviadas ao Papai Noel.">
+  <title>Cartinhas de Natal — Correio do Papai Noel</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700;800;900&family=Pacifico&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html" aria-label="Voltar ao formulário">
+      <span class="brand-mark">✦</span>
+      <span>Correio de Natal</span>
+    </a>
+    <nav>
+      <a class="nav-link" href="index.html">Escrever cartinha <span aria-hidden="true">→</span></a>
+    </nav>
+  </header>
+
+  <main class="letters-page">
+    <section class="letters-heading">
+      <p class="eyebrow">Correio do Polo Norte</p>
+      <h1>Cartinhas recebidas</h1>
+    </section>
+
+    <div id="loading" class="loading">O trenó está chegando...</div>
+    <div id="letters" class="letters-grid" aria-live="polite"></div>
+  </main>
+
+  <script src="storage.js"></script>
+  <script src="cartas.js"></script>
+</body>
+</html>
